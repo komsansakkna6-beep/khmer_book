@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'login_screen.dart';
+import 'home_screen.dart';
 
 void main() {
   runApp(const KhmerBookApp());
@@ -46,7 +46,7 @@ class _KhmerBookAppState extends State<KhmerBookApp> {
         ),
       ),
       themeMode: _themeMode,
-      home: LoginScreen(
+      home: HomeScreen(
         isDark: _themeMode == ThemeMode.dark,
         onThemeChange: _changeTheme,
       ),
