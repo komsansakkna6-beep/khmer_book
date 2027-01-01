@@ -81,7 +81,7 @@ class MarketplaceScreen extends StatelessWidget {
       price: '\$420',
       location: 'Phnom Penh',
       image:
-          'https://www.engadget.com/engadget/apple-ipad-air-5th-generation-review-130019050/95382f30-a47c-11ec-b4ee-e7ced6ca0f82.jpg',
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLbKBQ9BdgZwdhjE9Sd_Fg3NuHKHN6vHqxZYukjnIZN2avbPLo5GdM3VM&s=10.jpg',
       description: 'iPad Air great for notes and drawing.',
     ),
     _ProductItem(

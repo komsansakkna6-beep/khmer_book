@@ -62,7 +62,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       online: true,
       hasStory: true,
       avatar:
-          'https://images.pexels.com/photos/38490374/pexels-photo-38490374.jpeg?cs=srgb&dl=pexels-yoka-2162789112-38490374.jpg&fm=jpg',
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v7n50gI6aT3GCu5jV7PFTU0k4hT9ko-SBMgOVSxkV33AJQSry8X2RiJo&s=10.jpg',
     ),
     _FriendItem(
       name: 'Sopheak',
@@ -70,7 +70,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       online: false,
       hasStory: true,
       avatar:
-          'https://img.magnific.com/free-photo/lifestyle-scene-anime-style-with-person-doing-daily-tasks_23-2151002601.jpg?semt=ais_hybrid&w=740&q=80.jpg',
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9KkOiED40DubwGwyUKvgWNVlhg_f3psqqOLKPxK7-gtyNqoTl3yP0j6M&s=10.jpg',
     ),
     _FriendItem(
       name: 'Sokha',
@@ -102,7 +102,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       online: false,
       hasStory: false,
       avatar:
-          'https://i.pinimg.com/736x/4f/9a/b1/4f9ab1ea054a75e31910d7bf92518f24.jpg',
+          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMiKqOtqq-0VzacNO2--_OiRjN2OHbYAJzgz1a1f1g9mVb5D46ZUupJvo&s=10.jpg',
     ),
   ];
 

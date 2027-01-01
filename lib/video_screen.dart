@@ -78,18 +78,6 @@ class _VideoScreenState extends State<VideoScreen> {
     ),
   ];
 
-  late final Set<String> _followedCreators = {
-    for (final reel in _reels) reel.creator,
-  };
-
-  void _toggleFollow(String creator) {
-    setState(() {
-      if (!_followedCreators.add(creator)) {
-        _followedCreators.remove(creator);
-      }
-    });
-  }
-
   @override
   void dispose() {
     _pageController.dispose();
@@ -110,12 +98,9 @@ class _VideoScreenState extends State<VideoScreen> {
               setState(() => _activeIndex = index);
             },
             itemBuilder: (context, index) {
-              final reel = _reels[index];
               return _ReelPlayerPage(
-                item: reel,
+                item: _reels[index],
                 isActive: index == _activeIndex,
-                isFollowing: _followedCreators.contains(reel.creator),
-                onToggleFollow: () => _toggleFollow(reel.creator),
               );
             },
           ),
@@ -163,14 +148,10 @@ class _VideoScreenState extends State<VideoScreen> {
 class _ReelPlayerPage extends StatefulWidget {
   final _ReelItem item;
   final bool isActive;
-  final bool isFollowing;
-  final VoidCallback onToggleFollow;
 
   const _ReelPlayerPage({
     required this.item,
     required this.isActive,
-    required this.isFollowing,
-    required this.onToggleFollow,
   });
 
   @override
@@ -182,6 +163,7 @@ class _ReelPlayerPageState extends State<_ReelPlayerPage> {
   bool _initialized = false;
   bool _liked = false;
   bool _saved = false;
+  bool _following = false;
   bool _expandedCaption = false;
 
   @override
@@ -347,7 +329,7 @@ class _ReelPlayerPageState extends State<_ReelPlayerPage> {
                     ),
                     const SizedBox(width: 8),
                     OutlinedButton(
-                      onPressed: widget.onToggleFollow,
+                      onPressed: () => setState(() => _following = !_following),
                       style: OutlinedButton.styleFrom(
                         foregroundColor: Colors.white,
                         side: const BorderSide(color: Colors.white70),
@@ -359,7 +341,7 @@ class _ReelPlayerPageState extends State<_ReelPlayerPage> {
                         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                       ),
                       child: Text(
-                        widget.isFollowing ? 'Following' : 'Follow',
+                        _following ? 'Following' : 'Follow',
                         style: const TextStyle(fontSize: 12),
                       ),
                     ),

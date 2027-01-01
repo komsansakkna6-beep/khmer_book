@@ -338,7 +338,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   imageUrl:
                       'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhiRNwfVTF4CwManDaT0q-_X2bSaNi4zwfZsuTFSmNNw&s=10.jpg',
                   avatarUrl:
-                      'https://img.magnific.com/free-photo/lifestyle-scene-anime-style-with-person-doing-daily-tasks_23-2151002601.jpg?semt=ais_hybrid&w=740&q=80.jpg',
+                      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9KkOiED40DubwGwyUKvgWNVlhg_f3psqqOLKPxK7-gtyNqoTl3yP0j6M&s=10.jpg',
                   showAvatar: true,
                 ),
                 const StoryCard(
@@ -380,10 +380,8 @@ class _HomeScreenState extends State<HomeScreen> {
           const PostCard(
             name: 'Jasmine',
             text: 'Study session done for today.',
-            image:
-                'https://i.pinimg.com/736x/2b/42/2f/2b422f4cc7ccaea7b9f2444ca051ee62.jpg',
-            avatar:
-                'https://m.media-amazon.com/images/I/51jhoWRS6iL._AC_UF894,1000_QL80_.jpg',
+            image: 'https://images.stockcake.com/public/d/8/c/d8cea77f-c2bc-4da9-a3d6-fc77f8049ba4_large/focused-study-session-stockcake.jpg',
+            avatar: 'https://m.media-amazon.com/images/I/51jhoWRS6iL._AC_UF894,1000_QL80_.jpg',
           ),
           const PostCard(
             name: 'Vicheka',
@@ -399,7 +397,7 @@ class _HomeScreenState extends State<HomeScreen> {
             image:
                 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqTrvz2WDRxr3IcwlRXHKbrys8zyGavIBDz9sAqxKHS02eitnXzXRVfSBC&s=10.jpg',
             avatar:
-                'https://i.pinimg.com/736x/4f/9a/b1/4f9ab1ea054a75e31910d7bf92518f24.jpg',
+                'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMiKqOtqq-0VzacNO2--_OiRjN2OHbYAJzgz1a1f1g9mVb5D46ZUupJvo&s=10.jpg',
           ),
           const PostCard(
             name: 'Sienna',

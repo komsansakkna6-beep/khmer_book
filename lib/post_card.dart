@@ -21,6 +21,43 @@ class PostCard extends StatefulWidget {
 class _PostCardState extends State<PostCard> {
   bool isLiked = false;
 
+  bool _isNetworkPath(String value) {
+    return value.startsWith('http://') || value.startsWith('https://');
+  }
+
+  ImageProvider _avatarProvider(String value) {
+    if (_isNetworkPath(value)) {
+      return NetworkImage(value);
+    }
+    return AssetImage(value);
+  }
+
+  Widget _buildPostImage(String value) {
+    if (_isNetworkPath(value)) {
+      return Image.network(
+        value,
+        width: double.infinity,
+        height: 230,
+        fit: BoxFit.cover,
+        errorBuilder: (_, _, _) => const SizedBox(
+          height: 230,
+          child: Center(child: Icon(Icons.image)),
+        ),
+      );
+    }
+
+    return Image.asset(
+      value,
+      width: double.infinity,
+      height: 230,
+      fit: BoxFit.cover,
+      errorBuilder: (_, _, _) => const SizedBox(
+        height: 230,
+        child: Center(child: Icon(Icons.image)),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Card(
@@ -31,7 +68,7 @@ class _PostCardState extends State<PostCard> {
         children: [
           ListTile(
             leading: CircleAvatar(
-              backgroundImage: NetworkImage(widget.avatar),
+              backgroundImage: _avatarProvider(widget.avatar),
             ),
             title: Text(
               widget.name,
@@ -46,16 +83,7 @@ class _PostCardState extends State<PostCard> {
             padding: const EdgeInsets.all(12),
             child: Text(widget.text),
           ),
-          Image.network(
-            widget.image,
-            width: double.infinity,
-            height: 230,
-            fit: BoxFit.cover,
-            errorBuilder: (_, _, _) => const SizedBox(
-              height: 230,
-              child: Center(child: Icon(Icons.image)),
-            ),
-          ),
+          _buildPostImage(widget.image),
           Padding(
             padding: const EdgeInsets.all(12),
             child: Text(
