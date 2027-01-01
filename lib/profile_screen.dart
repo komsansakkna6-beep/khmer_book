@@ -40,7 +40,7 @@ class _FriendItem {
 
 class _ProfileScreenState extends State<ProfileScreen> {
   static const String _coverUrl =
-      'https://img.magnific.com/free-photo/three-adorable-kittens-playing-flowery-meadow_23-2152029037.jpg?semt=ais_hybrid&w=740&q=80.jpg';
+      'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDNRO9Zyus_SLC_oIgymyPeIkrOJmLbxGXa69vfSVjpngZRlFIeBBpC9K7&s=10.jpg';
 
   int _selectedTabIndex = 0;
   bool _likedNewYearPost = false;
@@ -62,7 +62,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
       online: true,
       hasStory: true,
       avatar:
-          'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8v7n50gI6aT3GCu5jV7PFTU0k4hT9ko-SBMgOVSxkV33AJQSry8X2RiJo&s=10.jpg',
+          'https://images.pexels.com/photos/38490374/pexels-photo-38490374.jpeg?cs=srgb&dl=pexels-yoka-2162789112-38490374.jpg&fm=jpg',
     ),
     _FriendItem(
       name: 'Sopheak',
